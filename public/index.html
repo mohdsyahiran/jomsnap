@@ -24,9 +24,8 @@
             </div>
             <nav class="nav-links" id="nav-links">
                 <a href="#home">Home</a>
-                <a href="#services">What's Included</a>
-                <a href="#why">Why JomSnap</a>
-                <a href="#packages">Packages</a>
+                <a href="/photostrip">Design</a>
+                <a href="#packages">Package</a>
                 <a href="#contact">Contact</a>
             </nav>
             <div class="header-actions">
@@ -44,28 +43,55 @@
 
         <!-- Hero -->
         <section class="hero" id="home">
-            <div class="hero-glow hero-glow-1"></div>
-            <div class="hero-glow hero-glow-2"></div>
-            <div class="hero-spotlight" aria-hidden="true"></div>
-            <div class="hero-particles" aria-hidden="true">
-                <span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span>
-            </div>
-            <div class="container hero-content">
-                <span class="eyebrow-pill"><span class="pulse-dot"></span>Photobooth Specialists</span>
-                <h1>Capture Every Moment<br><em>With Style</em></h1>
-                <div class="sparkles" aria-hidden="true"><span>✦</span><span>✦</span><span>✦</span></div>
-                <p class="hero-description">
-                    Professional photobooth services with seamless setup and high-quality photo prints — for weddings, private events and corporate functions.
-                </p>
-                <span class="chip"><i class="fa-solid fa-location-dot"></i> Perak · Kuala Lumpur · Selangor · Perlis · Kedah · Penang</span>
-                <div class="action-buttons">
-                    <a href="https://wa.me/601161187310" class="btn btn-dark btn-lg" target="_blank" rel="noopener">
-                        <i class="fa-brands fa-whatsapp"></i> Get A Quote
-                    </a>
-                    <a href="#packages" class="btn btn-light btn-lg">
-                        View Packages <i class="fa-solid fa-arrow-down accent bounce-arrow"></i>
-                    </a>
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <span class="eyebrow">Photobooth for weddings and events</span>
+                    <h1>Your majlis, printed on the spot</h1>
+                    <p class="hero-description">
+                        A photobooth with a frame designed for your names, date and theme. Studio lighting, unlimited prints, and every photo in a cloud link after the event.
+                    </p>
+                    <div class="action-buttons">
+                        <a href="https://wa.me/601161187310?text=Hi%20JomSnap%2C%20saya%20nak%20quotation%20photobooth" class="btn btn-dark btn-lg" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-whatsapp"></i> Get a quote
+                        </a>
+                        <a href="#packages" class="btn btn-light btn-lg">View packages</a>
+                    </div>
+                    <p class="hero-region"><i class="fa-solid fa-location-dot"></i> Perak · Kuala Lumpur · Selangor · Perlis · Kedah · Penang</p>
                 </div>
+                <a href="/photostrip" class="hero-strips" aria-label="See all photostrip designs">
+                    <img class="hero-strip is-left" alt="" width="600" height="1800">
+                    <img class="hero-strip is-centre" alt="" width="600" height="1800">
+                    <img class="hero-strip is-right" alt="" width="600" height="1800">
+                    <script>
+                        // Show three different real strips on every visit
+                        (() => {
+                            const strips = [
+                                ["rahmat-solehah", "Midnight Navy Floral"], ["alif-humaira", "Crimson Rose"],
+                                ["syahiran-aida-nadia", "Watercolour Botanical"], ["dhia-aiman", "Maroon Lily"],
+                                ["fatin-aliff", "Sage Lace"], ["jamalina-nazmi", "Lavender Rose"],
+                                ["nabila-syafiq-luqman-aniesa", "Pencil Florals for Two"], ["luqman-nadhira", "Peach Blossom"],
+                                ["azizul-aisyah", "Sketched Couple"], ["shahirah-ghalib", "Burgundy Tulip"],
+                                ["suraya-mahyu", "Sage Photo Window"], ["ashman-zafiffy", "Coral Rose Garland"],
+                                ["ainil-dzakirin", "Midnight Navy Floral"], ["tadika-an-najaah", "Gold Songket"],
+                                ["smk-seri-perak", "Pastel Doodle"],
+                            ];
+                            for (let i = strips.length - 1; i > 0; i--) {
+                                const j = Math.floor(Math.random() * (i + 1));
+                                [strips[i], strips[j]] = [strips[j], strips[i]];
+                            }
+                            document.currentScript.parentElement.querySelectorAll(".hero-strip").forEach((img, i) => {
+                                img.src = `photostrips/${strips[i][0]}.jpg`;
+                                img.alt = `${strips[i][1]} photostrip`;
+                            });
+                        })();
+                    </script>
+                    <noscript>
+                        <img class="hero-strip is-left" src="photostrips/syahiran-aida-nadia.jpg" alt="Watercolour Botanical photostrip" width="600" height="1800">
+                        <img class="hero-strip is-centre" src="photostrips/rahmat-solehah.jpg" alt="Midnight Navy Floral photostrip" width="600" height="1800">
+                        <img class="hero-strip is-right" src="photostrips/alif-humaira.jpg" alt="Crimson Rose photostrip" width="600" height="1800">
+                    </noscript>
+                    <span class="hero-strips-link">See all designs <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
             </div>
         </section>
 
@@ -73,9 +99,9 @@
         <section class="section section-tint" id="services">
             <div class="container">
                 <div class="section-header">
-                    <span class="eyebrow">All-Inclusive Standard</span>
-                    <h2>What's Included</h2>
-                    <p>Everything you need for a seamless photobooth experience — all in one package.</p>
+                    <span class="eyebrow">In every package</span>
+                    <h2>What's included</h2>
+                    <p>The booth, the crew and the prints, set up and packed away for you</p>
                 </div>
                 <div class="inclusions-grid">
                     <div class="card inclusion">
@@ -98,7 +124,7 @@
                         </div>
                     </div>
                     <div class="card inclusion">
-                        <div class="icon-tile"><i class="fa-solid fa-hat-wizard"></i></div>
+                        <div class="icon-tile"><i class="fa-solid fa-glasses"></i></div>
                         <h3>Props and accessories</h3>
                     </div>
                     <div class="card inclusion">
@@ -108,45 +134,19 @@
                             <p>During photo capture</p>
                         </div>
                     </div>
-                    <div class="card inclusion inclusion-wide">
+                    <div class="card inclusion">
                         <div class="icon-tile icon-tile-dark"><i class="fa-solid fa-cloud-arrow-down"></i></div>
                         <div>
-                            <h3>Digital delivery via secure cloud storage <span class="tag">30 Days</span></h3>
-                            <p>Accessible for 30 days after your event.</p>
+                            <h3>Cloud link for every photo</h3>
+                            <p>Open for 30 days after your event</p>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Why JomSnap -->
-        <section class="section" id="why">
-            <div class="container">
-                <div class="section-header center">
-                    <span class="eyebrow">The JomSnap Difference</span>
-                    <h2>Why Choose JomSnap</h2>
-                    <p>We deliver more than just photos — we create memories that last a lifetime.</p>
-                </div>
-                <div class="why-grid">
-                    <div class="card why-card">
-                        <div class="why-top"><div class="icon-round"><i class="fa-solid fa-camera"></i></div><span class="why-num">01</span></div>
-                        <h3>Premium Equipment</h3>
-                        <p>Professional-grade camera and studio lighting for every session, ensuring crisp and beautiful results.</p>
-                    </div>
-                    <div class="card why-card">
-                        <div class="why-top"><div class="icon-round"><i class="fa-solid fa-palette"></i></div><span class="why-num">02</span></div>
-                        <h3>Custom Frame Design</h3>
-                        <p>Personalised photo frames with your event logo, theme and date — printed and ready on the spot.</p>
-                    </div>
-                    <div class="card why-card">
-                        <div class="why-top"><div class="icon-round"><i class="fa-solid fa-cloud"></i></div><span class="why-num">03</span></div>
-                        <h3>Instant Digital Access</h3>
-                        <p>All photos delivered via secure cloud link — guests can download their favourites for up to 30 days.</p>
-                    </div>
-                    <div class="card why-card">
-                        <div class="why-top"><div class="icon-round"><i class="fa-solid fa-user-group"></i></div><span class="why-num">04</span></div>
-                        <h3>Experienced Crew</h3>
-                        <p>Our friendly professional team manages the entire setup so you can focus on enjoying your event.</p>
+                    <div class="card inclusion">
+                        <div class="icon-tile"><i class="fa-solid fa-user-group"></i></div>
+                        <div>
+                            <h3>Crew who run the booth</h3>
+                            <p>They manage the whole setup so you can enjoy your event</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -156,9 +156,9 @@
         <section class="section section-tint" id="packages">
             <div class="container">
                 <div class="section-header center">
-                    <span class="eyebrow">Transparent Pricing</span>
-                    <h2>Photobooth Packages</h2>
-                    <p>Flexible pricing tailored to your event type and location.</p>
+                    <span class="eyebrow">Packages</span>
+                    <h2>Pick your hours</h2>
+                    <p>Every package comes with unlimited prints, a backdrop with props and digital copies of all photos</p>
                 </div>
 
                 <div class="packages-grid">
@@ -168,37 +168,16 @@
                             <div>
                                 <h3>Basic</h3>
                             </div>
-                            <span class="hours">2 Hours</span>
+                            <span class="hours">2 hours</span>
                         </div>
                         <ul class="features">
-                            <li><i class="fa-regular fa-circle-check"></i>2 Hours Service</li>
-                            <li><i class="fa-regular fa-circle-check"></i>Unlimited Photo Prints</li>
-                            <li><i class="fa-regular fa-circle-check"></i>Backdrop &amp; Props</li>
-                            <li><i class="fa-regular fa-circle-check"></i>Digital Copies of All Photos</li>
+                            <li><i class="fa-regular fa-circle-check"></i>2 hours service</li>
+                            <li><i class="fa-regular fa-circle-check"></i>Unlimited photo prints</li>
+                            <li><i class="fa-regular fa-circle-check"></i>Backdrop &amp; props</li>
+                            <li><i class="fa-regular fa-circle-check"></i>Digital copies of all photos</li>
                         </ul>
                         <a href="https://wa.me/601161187310?text=Hi%20JomSnap%2C%20saya%20berminat%20dengan%20package%20Basic" class="btn btn-soft btn-block" target="_blank" rel="noopener">
-                            <i class="fa-brands fa-whatsapp"></i> Request Quote
-                        </a>
-                    </div>
-
-                    <div class="card package featured">
-                        <div class="ribbon"><i class="fa-solid fa-star"></i> Recommended</div>
-                        <div class="package-head">
-                            <div>
-                                <h3>Premium</h3>
-                            </div>
-                            <span class="hours">4 Hours</span>
-                        </div>
-                        <ul class="features">
-                            <li><i class="fa-solid fa-circle-check"></i>4 Hours Service</li>
-                            <li><i class="fa-solid fa-circle-check"></i>Unlimited Photo Prints</li>
-                            <li><i class="fa-solid fa-circle-check"></i>Backdrop &amp; Props</li>
-                            <li><i class="fa-solid fa-circle-check"></i>Digital Copies of All Photos</li>
-                            <li class="strong"><i class="fa-solid fa-gift"></i>Free Guestbook</li>
-                            <li class="perk"><i class="fa-solid fa-envelope-open-text"></i><span>Free Kad Kahwin Digital by <strong>nikahsanding.com</strong></span></li>
-                        </ul>
-                        <a href="https://wa.me/601161187310?text=Hi%20JomSnap%2C%20saya%20berminat%20dengan%20package%20Premium" class="btn btn-dark btn-block" target="_blank" rel="noopener">
-                            <i class="fa-brands fa-whatsapp"></i> Request Quote
+                            <i class="fa-brands fa-whatsapp"></i> Request quote
                         </a>
                     </div>
 
@@ -207,17 +186,38 @@
                             <div>
                                 <h3>Standard</h3>
                             </div>
-                            <span class="hours">3 Hours</span>
+                            <span class="hours">3 hours</span>
                         </div>
                         <ul class="features">
-                            <li><i class="fa-regular fa-circle-check"></i>3 Hours Service</li>
-                            <li><i class="fa-regular fa-circle-check"></i>Unlimited Photo Prints</li>
-                            <li><i class="fa-regular fa-circle-check"></i>Backdrop &amp; Props</li>
-                            <li><i class="fa-regular fa-circle-check"></i>Digital Copies of All Photos</li>
-                            <li class="strong"><i class="fa-solid fa-gift"></i>Free Guestbook</li>
+                            <li><i class="fa-regular fa-circle-check"></i>3 hours service</li>
+                            <li><i class="fa-regular fa-circle-check"></i>Unlimited photo prints</li>
+                            <li><i class="fa-regular fa-circle-check"></i>Backdrop &amp; props</li>
+                            <li><i class="fa-regular fa-circle-check"></i>Digital copies of all photos</li>
+                            <li class="strong"><i class="fa-solid fa-gift"></i>Free guestbook</li>
                         </ul>
                         <a href="https://wa.me/601161187310?text=Hi%20JomSnap%2C%20saya%20berminat%20dengan%20package%20Standard" class="btn btn-soft btn-block" target="_blank" rel="noopener">
-                            <i class="fa-brands fa-whatsapp"></i> Request Quote
+                            <i class="fa-brands fa-whatsapp"></i> Request quote
+                        </a>
+                    </div>
+
+                    <div class="card package featured">
+                        <div class="ribbon">Recommended</div>
+                        <div class="package-head">
+                            <div>
+                                <h3>Premium</h3>
+                            </div>
+                            <span class="hours">4 hours</span>
+                        </div>
+                        <ul class="features">
+                            <li><i class="fa-solid fa-circle-check"></i>4 hours service</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Unlimited photo prints</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Backdrop &amp; props</li>
+                            <li><i class="fa-solid fa-circle-check"></i>Digital copies of all photos</li>
+                            <li class="strong"><i class="fa-solid fa-gift"></i>Free guestbook</li>
+                            <li class="perk"><i class="fa-solid fa-envelope-open-text"></i><span>Free digital kad kahwin by <strong>nikahsanding.com</strong></span></li>
+                        </ul>
+                        <a href="https://wa.me/601161187310?text=Hi%20JomSnap%2C%20saya%20berminat%20dengan%20package%20Premium" class="btn btn-dark btn-block" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-whatsapp"></i> Request quote
                         </a>
                     </div>
 
@@ -234,8 +234,8 @@
         <section class="section" id="terms">
             <div class="container">
                 <div class="section-header center">
-                    <span class="eyebrow">Booking Info</span>
-                    <h2>Terms &amp; Conditions</h2>
+                    <span class="eyebrow">Booking info</span>
+                    <h2>Terms &amp; conditions</h2>
                 </div>
                 <div class="terms-grid">
                     <div class="card term"><div class="icon-round sm"><i class="fa-solid fa-lock"></i></div><p>Booking slots are secured upon deposit confirmation</p></div>
@@ -250,12 +250,9 @@
         <section class="section section-tint" id="contact">
             <div class="container">
                 <div class="cta-panel">
-                    <div class="cta-glow cta-glow-1"></div>
-                    <div class="cta-glow cta-glow-2"></div>
-                    <div class="sparkles" aria-hidden="true"><span>✦</span><span>✦</span><span>✦</span></div>
-                    <h2>Let's Make It Happen</h2>
-                    <p>Get a personalised quote for your event — we'd love to hear from you.</p>
-                    <a href="https://wasap.my/601161187310/Hi+JomSnap" class="btn btn-dark btn-xl" target="_blank" rel="noopener">
+                    <h2>Check your date with us</h2>
+                    <p>Send us your event date and location on WhatsApp and we'll reply with a quote</p>
+                    <a href="https://wa.me/601161187310?text=Hi%20JomSnap%2C%20saya%20nak%20semak%20tarikh%20untuk%20photobooth" class="btn btn-dark btn-xl" target="_blank" rel="noopener">
                         <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
                     </a>
                     <div class="social-pills">
@@ -284,18 +281,18 @@
                     <span class="footer-region"><i class="fa-solid fa-location-dot"></i> Perak · Kuala Lumpur · Selangor · Perlis · Kedah · Penang</span>
                 </div>
                 <div>
-                    <h4>Quick Links</h4>
+                    <h4>Quick links</h4>
                     <ul class="footer-links">
-                        <li><a href="#services">What's Included</a></li>
-                        <li><a href="#why">Why JomSnap</a></li>
+                        <li><a href="/photostrip">Photostrip &amp; backdrop designs</a></li>
+                        <li><a href="#services">What's included</a></li>
                         <li><a href="#packages">Packages</a></li>
-                        <li><a href="#terms">Terms &amp; Conditions</a></li>
+                        <li><a href="#terms">Terms &amp; conditions</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4>Connect With Us</h4>
+                    <h4>Connect with us</h4>
                     <ul class="footer-links footer-connect">
-                        <li><a href="https://wasap.my/601161187310/Hi+JomSnap" target="_blank" rel="noopener"><span class="icon-round xs"><i class="fa-brands fa-whatsapp"></i></span>+6011-6118 7310</a></li>
+                        <li><a href="https://wa.me/601161187310" target="_blank" rel="noopener"><span class="icon-round xs"><i class="fa-brands fa-whatsapp"></i></span>+6011-6118 7310</a></li>
                         <li><a href="https://www.instagram.com/jomsnapbooth" target="_blank" rel="noopener"><span class="icon-round xs"><i class="fa-brands fa-instagram"></i></span>@jomsnapbooth</a></li>
                         <li><a href="https://www.tiktok.com/@jomsnap" target="_blank" rel="noopener"><span class="icon-round xs"><i class="fa-brands fa-tiktok"></i></span>@jomsnap</a></li>
                         <li><a href="https://www.threads.com/@jomsnap.my" target="_blank" rel="noopener"><span class="icon-round xs"><i class="fa-brands fa-threads"></i></span>@jomsnap.my</a></li>

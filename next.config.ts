@@ -5,7 +5,10 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   // The public website is plain static files in public/; serve its homepage at /
   async rewrites() {
-    return [{ source: "/", destination: "/index.html" }];
+    return [
+      { source: "/", destination: "/index.html" },
+      { source: "/photostrip", destination: "/photostrip.html" },
+    ];
   },
   partialPrefetching: true,
   turbopack: {
