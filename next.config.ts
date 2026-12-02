@@ -7,7 +7,14 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       { source: "/", destination: "/index.html" },
-      { source: "/photostrip", destination: "/photostrip.html" },
+      { source: "/design", destination: "/design.html" },
+    ];
+  },
+  // The Design page used to live at /photostrip; keep old shared links working
+  async redirects() {
+    return [
+      { source: "/photostrip", destination: "/design", permanent: true },
+      { source: "/photostrip.html", destination: "/design", permanent: true },
     ];
   },
   partialPrefetching: true,
